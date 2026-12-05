@@ -20,7 +20,7 @@
     "babel-plugin-polyfill-corejs3": "^1",
     "core-js-pure": "^3",
     "esbuild-loader": "^4",
-    "glob": "^14",
+    "glob": "^15",
     "path": "0.12.7",
     "q-i": "2.0.1",
     "semantic-ui-react": "^2",
