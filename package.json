@@ -26,7 +26,7 @@
     "semantic-ui-react": "^2",
     "terser-webpack-plugin": "^5.6.1",
     "typescript": "^7",
-    "webpack": "^5.114.2",
+    "webpack": "^5.114.5",
     "webpack-cli": "^8.0.0"
   },
   "private": true,
